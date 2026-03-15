@@ -1,0 +1,243 @@
+.wrapper {
+  padding: 40px 0 72px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 640px) minmax(0, 1fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.leftColumn {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.rightColumn {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+
+.imageWrap {
+  position: relative;
+  width: 640px;
+  height: 512px;
+  max-width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.25;
+  margin-bottom: 0;
+}
+
+.headingRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.idShort {
+  color: var(--color-text-muted);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.locationLine {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.locationDetails {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.locationIcon {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+}
+
+.priceLine {
+  margin-top: 16px;
+  margin-bottom: 32px;
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33333;
+}
+
+.description {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  margin-bottom: 2px;
+}
+
+.list {
+  display: grid;
+  gap: 16px;
+  margin: 20px 0 0;
+  padding-left: 18px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.iconList {
+  list-style: none;
+  padding-left: 0;
+}
+
+.iconList li {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+}
+
+.iconList li::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  background-repeat: no-repeat;
+  background-size: 16px 16px;
+  background-image: url("data:image/svg+xml,%3Csvg%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20fill%3D%27none%27%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%3E%3Ccircle%20cx%3D%278%27%20cy%3D%278%27%20r%3D%277.25%27%20stroke%3D%27%23101828%27%20stroke-width%3D%271.5%27/%3E%3Cpath%20d%3D%27M4.9%208.2L7.1%2010.4L11.1%205.8%27%20stroke%3D%27%23101828%27%20stroke-width%3D%271.5%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27/%3E%3C/svg%3E");
+}
+
+.specList {
+  list-style: none;
+  padding-left: 0;
+}
+
+.specItem {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+}
+
+.specIcon {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  display: inline-flex;
+}
+
+.specIcon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.specIcon svg path {
+  fill: none;
+  stroke: #101828;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sectionTitle {
+  margin-top: 0;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.rightColumn > .sectionTitle:first-of-type {
+  margin-top: 68px;
+}
+
+.rightColumn > .sectionTitle:not(:first-of-type) {
+  margin-top: 110px;
+}
+
+.formWrap {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  background: var(--color-surface);
+}
+
+.formWrap p {
+  color: #8d929a;
+  margin: 6px 0 16px;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.form input,
+.form textarea {
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #8d929a;
+  background: #f7f7f7;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #8d929a;
+}
+
+.form textarea {
+  min-height: 88px;
+  resize: none;
+}
+
+.form button {
+  height: 40px;
+  min-width: 140px;
+  justify-self: center;
+  padding: 0 22px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 400;
+}
+
+.error {
+  color: var(--color-danger);
+}
+
+@media (max-width: 980px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .imageWrap {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 640 / 512;
+  }
+}

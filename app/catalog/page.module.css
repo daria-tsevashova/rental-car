@@ -1,0 +1,262 @@
+.wrapper {
+  padding: 44px 0 72px;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 28px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(3, max-content) auto;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.filters label {
+  display: grid;
+  gap: 8px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33333;
+  color: var(--gray);
+}
+
+.filterField {
+  position: relative;
+  display: grid;
+  gap: 8px;
+}
+
+.filterLabel {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33333;
+  color: var(--gray);
+}
+
+.selectTrigger {
+  width: 204px;
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--inputs);
+  color: var(--main);
+}
+
+.selectTriggerOpen {
+  border-radius: 12px;
+}
+
+.selectValue,
+.selectPlaceholder {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.selectValue {
+  color: var(--main);
+}
+
+.selectPlaceholder {
+  color: var(--main);
+}
+
+.selectIcon {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  color: var(--gray);
+  transition: transform var(--transition);
+}
+
+.selectIconOpen {
+  transform: rotate(180deg);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 20;
+  width: 204px;
+  height: 272px;
+  overflow-y: auto;
+  border: 1px solid var(--inputs);
+  border-radius: 12px;
+  padding: 14px 0;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+.dropdownOption {
+  width: 100%;
+  padding: 10px 16px;
+  text-align: left;
+  background: transparent;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.25;
+  color: var(--gray);
+}
+
+.dropdownOption:hover {
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.dropdownOptionSelected {
+  color: var(--main);
+}
+
+.filters input {
+  width: 204px;
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  color: var(--main);
+  background: var(--inputs);
+}
+
+.filters input::placeholder {
+  color: var(--main);
+  opacity: 1;
+}
+
+.mileageGroup {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  width: 320px;
+  height: 44px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--inputs);
+}
+
+.mileageFrom,
+.mileageTo {
+  flex: 0 0 50%;
+  width: 50%;
+  min-width: 0;
+  height: 44px;
+  border-radius: 0;
+  border: none;
+  background: transparent;
+}
+
+.mileageFrom {
+  border-radius: 0;
+}
+
+.mileageTo {
+  border-radius: 0;
+  border-left: 1px solid var(--main);
+}
+
+.mileageFrom:hover,
+.mileageTo:hover,
+.mileageFrom:focus,
+.mileageTo:focus,
+.mileageFrom:focus-visible,
+.mileageTo:focus-visible {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.filters input[type="number"]::-webkit-outer-spin-button,
+.filters input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.filters input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.searchBtn {
+  align-self: end;
+  width: 156px;
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 48px 32px;
+}
+
+.loader,
+.error,
+.empty {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.error {
+  color: var(--color-danger);
+}
+
+.moreWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.moreBtn {
+  height: 44px;
+  border-radius: 12px;
+  padding: 12px 51px;
+  border: 1px solid var(--button);
+  color: var(--color-text);
+  background: var(--color-surface);
+  font-weight: 400;
+}
+
+.moreBtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .filters {
+    grid-template-columns: repeat(2, max-content);
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
